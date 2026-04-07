@@ -1,0 +1,20 @@
+{
+  "name": "GpioKeyboard",
+  "version": "1.0.0",
+  "description": "General debounced GPIO keyboard with event callbacks",
+  "keywords": "keyboard, button, gpio, debounce",
+  "headers": "GpioKeyboard.h",
+  "repository":
+  {
+    "type": "git",
+    "url": "https://github.com/MarusGradinaru/Gpio-Keyboard.git"
+  },
+  "authors":
+  {
+    "name": "Marus Alexander",
+    "email": "marus.gradinaru@gmail.com",
+    "maintainer": true
+  },
+  "frameworks": "arduino",
+  "platforms": "espressif32"
+}
